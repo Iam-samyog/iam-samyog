@@ -1,7 +1,7 @@
 <!-- Custom CSS for animations -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007bff,100:00f5a0&height=200&section=header&text=Hello%20there,%20I'm%20Samyog!&fontSize=50&fontColor=FAFAFA&&fontAlignY=35" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:7F1D1D&height=200&section=header&text=Hello%20there,%20I'm%20Samyog!&fontSize=50&fontColor=F8FAFC&fontAlignY=35" width="100%"/>
 </div>
 
 <div align="center">
@@ -52,5 +52,5 @@
 
 <!-- Anime-style footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007bff,100:00f5a0&height=150&section=footer&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:7F1D1D&height=150&section=footer&fontSize=24&fontColor=F8FAFC&animation=twinkling&fontAlignY=65" width="100%"/>
 </div>
