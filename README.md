@@ -13,8 +13,7 @@
 
 <!-- Main profile section with anime aesthetics -->
 <div align='center'> 
-   <img src="https://media1.tenor.com/m/Txr7RYfzW-EAAAAC/anime-boy.gif" width="75%" />
-</div>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="80%" /></div>
 <hr/>
 <div>
   <h3 align="center"> Architecting digital solutions with precision and vision </h3>
