@@ -1,60 +1,56 @@
+<!-- Custom CSS for animations -->
+
 <div align="center">
-  <img src="./samyog-banner.gif" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:7F1D1D&height=200&section=header&text=Hello%20there,%20I'm%20Samyog!&fontSize=50&fontColor=F8FAFC&fontAlignY=35" width="100%"/>
 </div>
 
-<!-- <div align="center"> -->
+<div align="center">
   <!-- Animated greeting text -->
-  <!-- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=E8775A&center=true&vCenter=true&multiline=true&width=500&height=100&lines=Welcome+to+my+digital+domain;Where+code+becomes+reality" alt="Typing SVG" />
-</div> -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=007bff&center=true&vCenter=true&multiline=true&width=500&height=100&lines=Welcome+to+my+digital+domain;Where+code+becomes+reality" alt="Typing SVG" />
+</div>
 
 
 
 <!-- Main profile section with anime aesthetics -->
-<div > 
-<!-- <img src="./coding-room.gif" alt="Banner" width="80%" /></div> -->
+<div align='center'> 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="80%" /></div>
 <hr/>
 <div>
-  <p align="center" >
-  <img src="./about (1).svg" alt="Tools" height="56" />
-</p>
- <h3 align="center" >Every bug is a boss fight, and I like the rematch.</h3>
+  <h3 align="center"> Architecting digital solutions with precision and vision </h3>
+  
+  <p>
+    Like an anime protagonist facing impossible challenges, I navigate through complex code structures to build elegant solutions. Every project is a new puzzle, and every function is a carefully crafted tool. The real magic happens when code comes to life to make a tangible impact.
+  </p>
 
-<p>
-  Hey, I'm Samyog. I enjoy taking a messy problem apart, piece by piece, until the solution feels simple.
-Every project starts as a puzzle, and the best moment is when the last piece clicks
-  and something that only existed in my head starts working on the screen.
-
-
-
-  Away from projects, I <a href="https://github.com/Iam-samyog/DSA-Solution-Python">work through algorithms</a> and try out new languages.
-  Some problems take one try. Others take ten, a long walk and a fresh pair of eyes.
-  I don't mind, because getting stuck is usually where I learn the most.
-
-
-
-  When something beats me, I call it a training arc: study, practice, come back stronger.
-  I care about code that does its job well and makes sense to the next person who reads it.
-  The goal is simple: keep leveling up, and build things that actually help people.
-</p>
+  <p>
+    When I'm not coding, I'm analyzing algorithms or exploring new languages. I treat every setback as a "training arc"—a chance to level up and come back stronger. My goal is to turn vision into reality, proving that programming isn't just a skill, but a lifelong quest for mastery.
+  </p>
+</div>
  
   <hr/>
+     
+  
+
+
+<!--Technical Arsenal-->
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,react,nextjs,django,fastapi,tailwind,git,docker&theme=dark&perline=12" />
+
 </div>
 
-<p align="center">
-  <img src="./projects.svg" alt="Tools" height="56" />
-</p>
-<p align="center">
-  <img src="./snapnest.svg" alt="SnapNest" width="49%" />
-  <img src="./devnix.svg" alt="Devnix" width="49%" />
-  <img src="./finvantage.svg" alt="FinVantage" width="49%" />
-  <img src="./citypulse.svg" alt="CityPulse" width="49%" />
-</p>
-<hr>
 
+
+<!-- Coding quote -->
+<div align="center">
+  <br>
+ 
+  <h3><strong>"Clean code always looks like it was written by someone who cares."</strong></h3>
+</div>
 
 
 
 <!-- Anime-style footer -->
 <div align="center">
-  <img src="./samyog-footer.gif" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:7F1D1D&height=150&section=footer&fontSize=24&fontColor=F8FAFC&animation=twinkling&fontAlignY=65" width="100%"/>
 </div>
