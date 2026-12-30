@@ -1,6 +1,6 @@
-<div align="center">
+<!-- <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:143A4A,50:24586A,100:E8775A&height=200&section=header&text=Hello%20there,%20I'm%20Samyog!&fontSize=50&fontColor=FFF3D6&fontAlignY=35" width="100%"/>
-</div>
+</div> -->
 
 <div align="center">
   <!-- Animated greeting text -->
@@ -49,6 +49,6 @@
 
 
 <!-- Anime-style footer -->
-<div align="center">
+<!-- <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:143A4A,50:24586A,100:E8775A&height=150&section=footer&fontSize=24&fontColor=FFF3D6&animation=twinkling&fontAlignY=65" width="100%"/>
-</div>
+</div> -->
