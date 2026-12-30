@@ -10,11 +10,11 @@
 
 
 <!-- Main profile section with anime aesthetics -->
-<div align='center'> 
+<div > 
 <!-- <img src="./coding-room.gif" alt="Banner" width="80%" /></div> -->
 <hr/>
 <div>
-  <p >
+  <p align="center" >
   <img src="./about (1).svg" alt="Tools" height="56" />
 </p>
  <h3 >Every bug is a boss fight, and I like the rematch.</h3>
