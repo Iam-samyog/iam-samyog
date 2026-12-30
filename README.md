@@ -17,16 +17,25 @@
   <p align="center">
   <img src="./about (1).svg" alt="Tools" height="56" />
 </p>
-  <h3 align="center"> Architecting digital solutions with precision and vision </h3>
-  
-  <p>
-    Like an anime protagonist facing impossible challenges, I navigate through complex code structures to build elegant solutions. Every project is a new puzzle, and every function is a carefully crafted tool. The real magic happens when code comes to life to make a tangible impact.
-  </p>
+ <h3 >Every bug is a boss fight, and I like the rematch.</h3>
 
-  <p>
-    When I'm not coding, I'm analyzing algorithms or exploring new languages. I treat every setback as a "training arc"—a chance to level up and come back stronger. My goal is to turn vision into reality, proving that programming isn't just a skill, but a lifelong quest for mastery.
-  </p>
-</div>
+<p>
+  Hey, I'm Samyog. I enjoy taking a messy problem apart, piece by piece, until the solution feels simple.<br/>
+  Every project starts as a puzzle, and the best moment is when the last piece clicks<br/>
+  and something that only existed in my head starts working on the screen.
+</p>
+
+<p >
+  Away from projects, I <a href="https://github.com/Iam-samyog/DSA-Solution-Python">work through algorithms</a> and try out new languages.<br/>
+  Some problems take one try. Others take ten, a long walk and a fresh pair of eyes.<br/>
+  I don't mind, because getting stuck is usually where I learn the most.
+</p>
+
+<p >
+  When something beats me, I call it a training arc: study, practice, come back stronger.<br/>
+  I care about code that does its job well and makes sense to the next person who reads it.<br/>
+  The goal is simple: keep leveling up, and build things that actually help people.
+</p>
  
   <hr/>
 
