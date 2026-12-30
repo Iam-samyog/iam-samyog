@@ -14,6 +14,9 @@
 <!-- <img src="./coding-room.gif" alt="Banner" width="80%" /></div> -->
 <hr/>
 <div>
+  <p align="center">
+  <img src="./about.svg" alt="Tools" height="56" />
+</p>
   <h3 align="center"> Architecting digital solutions with precision and vision </h3>
   
   <p>
@@ -26,15 +29,20 @@
 </div>
  
   <hr/>
-     
+
+<p align="center">
+  <img src="./projects.svg" alt="Tools" height="56" />
+</p>
 <p align="center">
   <img src="./snapnest.svg" alt="SnapNest" width="49%" />
   <img src="./devnix.svg" alt="Devnix" width="49%" />
   <img src="./finvantage.svg" alt="FinVantage" width="49%" />
   <img src="./citypulse.svg" alt="CityPulse" width="49%" />
 </p>
-
-
+<hr>
+<p align="center">
+  <img src="./tools.svg" alt="Tools" height="56" />
+</p>
 <!--Technical Arsenal-->
 <div align="center">
 
@@ -50,7 +58,10 @@
  
   <h3><strong>"Clean code always looks like it was written by someone who cares."</strong></h3>
 </div> -->
-
+<p>
+  
+</p>
+<hr>
 
 
 <!-- Anime-style footer -->
