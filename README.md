@@ -1,6 +1,6 @@
-<!-- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:143A4A,50:24586A,100:E8775A&height=200&section=header&text=Hello%20there,%20I'm%20Samyog!&fontSize=50&fontColor=FFF3D6&fontAlignY=35" width="100%"/>
-</div> -->
+<div align="center">
+  <img src="./samyog-banner.gif" width="100%"/>
+</div>
 
 <div align="center">
   <!-- Animated greeting text -->
