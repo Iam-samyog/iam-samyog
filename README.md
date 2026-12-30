@@ -27,7 +27,12 @@
  
   <hr/>
      
-  
+<p align="center">
+  <img src="./snapnest.svg" alt="SnapNest" width="49%" />
+  <img src="./devnix.svg" alt="Devnix" width="49%" />
+  <img src="./finvantage.svg" alt="FinVantage" width="49%" />
+  <img src="./citypulse.svg" alt="CityPulse" width="49%" />
+</p>
 
 
 <!--Technical Arsenal-->
