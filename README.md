@@ -49,6 +49,6 @@
 
 
 <!-- Anime-style footer -->
-<!-- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:143A4A,50:24586A,100:E8775A&height=150&section=footer&fontSize=24&fontColor=FFF3D6&animation=twinkling&fontAlignY=65" width="100%"/>
-</div> -->
+<div align="center">
+  <img src="./samyog-footer.gif" width="100%"/>
+</div>
