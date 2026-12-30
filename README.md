@@ -40,15 +40,15 @@
   <img src="./citypulse.svg" alt="CityPulse" width="49%" />
 </p>
 <hr>
-<p align="center">
+<!-- <p align="center">
   <img src="./tools.svg" alt="Tools" height="56" />
-</p>
+</p> -->
 <!--Technical Arsenal-->
-<div align="center">
+<!-- <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,react,nextjs,django,fastapi,tailwind,git,docker&theme=dark&perline=12" />
+<!-- <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,react,nextjs,django,fastapi,tailwind,git,docker&theme=dark&perline=12" />
 
-</div>
+</div> --> -->
 
 
 
