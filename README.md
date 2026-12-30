@@ -40,24 +40,7 @@
   <img src="./citypulse.svg" alt="CityPulse" width="49%" />
 </p>
 <hr>
-<!-- <p align="center">
-  <img src="./tools.svg" alt="Tools" height="56" />
-</p> -->
-<!--Technical Arsenal-->
-<!-- <div align="center">
 
-<!-- <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,react,nextjs,django,fastapi,tailwind,git,docker&theme=dark&perline=12" />
-
-</div> --> -->
-
-
-
-<!-- Coding quote -->
-<!-- <div align="center">
-  <br>
- 
-  <h3><strong>"Clean code always looks like it was written by someone who cares."</strong></h3>
-</div> -->
 
 
 
