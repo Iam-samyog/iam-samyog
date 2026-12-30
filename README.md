@@ -15,7 +15,7 @@
 <hr/>
 <div>
   <p align="center">
-  <img src="./about.svg" alt="Tools" height="56" />
+  <img src="./about (1).svg" alt="Tools" height="56" />
 </p>
   <h3 align="center"> Architecting digital solutions with precision and vision </h3>
   
