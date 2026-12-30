@@ -20,20 +20,20 @@
  <h3 >Every bug is a boss fight, and I like the rematch.</h3>
 
 <p>
-  Hey, I'm Samyog. I enjoy taking a messy problem apart, piece by piece, until the solution feels simple.<br/>
-  Every project starts as a puzzle, and the best moment is when the last piece clicks<br/>
+  Hey, I'm Samyog. I enjoy taking a messy problem apart, piece by piece, until the solution feels simple.
+Every project starts as a puzzle, and the best moment is when the last piece clicks
   and something that only existed in my head starts working on the screen.
 
 
 
-  Away from projects, I <a href="https://github.com/Iam-samyog/DSA-Solution-Python">work through algorithms</a> and try out new languages.<br/>
-  Some problems take one try. Others take ten, a long walk and a fresh pair of eyes.<br/>
+  Away from projects, I <a href="https://github.com/Iam-samyog/DSA-Solution-Python">work through algorithms</a> and try out new languages.
+  Some problems take one try. Others take ten, a long walk and a fresh pair of eyes.
   I don't mind, because getting stuck is usually where I learn the most.
 
 
 
-  When something beats me, I call it a training arc: study, practice, come back stronger.<br/>
-  I care about code that does its job well and makes sense to the next person who reads it.<br/>
+  When something beats me, I call it a training arc: study, practice, come back stronger.
+  I care about code that does its job well and makes sense to the next person who reads it.
   The goal is simple: keep leveling up, and build things that actually help people.
 </p>
  
