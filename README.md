@@ -45,11 +45,11 @@
 
 
 <!-- Coding quote -->
-<div align="center">
+<!-- <div align="center">
   <br>
  
   <h3><strong>"Clean code always looks like it was written by someone who cares."</strong></h3>
-</div>
+</div> -->
 
 
 
