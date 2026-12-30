@@ -58,10 +58,7 @@
  
   <h3><strong>"Clean code always looks like it was written by someone who cares."</strong></h3>
 </div> -->
-<p>
-  
-</p>
-<hr>
+
 
 
 <!-- Anime-style footer -->
