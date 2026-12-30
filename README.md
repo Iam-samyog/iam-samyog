@@ -11,7 +11,7 @@
 
 <!-- Main profile section with anime aesthetics -->
 <div align='center'> 
-<img src="./coding-room.gif" alt="Banner" width="80%" /></div>
+<!-- <img src="./coding-room.gif" alt="Banner" width="80%" /></div> -->
 <hr/>
 <div>
   <h3 align="center"> Architecting digital solutions with precision and vision </h3>
